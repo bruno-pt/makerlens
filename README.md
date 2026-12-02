@@ -2,7 +2,7 @@
 
 **See what you really keep from every Etsy sale.**
 
-🔗 **Live:** https://bruno-240608.github.io/makerlens/
+🔗 **Live:** https://bruno-pt.github.io/makerlens/
 
 Etsy shows sellers what they sold, but not what's left after all the fees. MakerLens reads the CSV files Etsy already lets sellers download and shows:
 
